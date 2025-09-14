@@ -1,0 +1,90 @@
+body{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;              
+    background-color: beige;
+}
+.age_calculator{
+    background: linear-gradient(135deg, rgba(186, 201, 17, 0.1), #b17ce11a);
+    padding: 20px;
+    width: 30%;
+    height: auto;
+    display: flex;
+    flex-direction: column;  
+    justify-content: center;
+    align-items: center;
+    animation: fadeIn 0.5s ease-in;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+
+
+}
+
+h1{
+    font-weight: 600;
+    /* font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; */
+    width: auto;
+    margin-bottom: 15px;
+    font-size: 40px;
+
+
+
+}
+.age_calculator:hover {
+    transform: translateY(-5px);
+}
+#input-para{
+    font-weight: 800;
+    font-size: 19px;
+    margin-top: 15px;
+
+}
+.date{
+    padding: 15px;
+            font-size: 16px;
+            border-radius: 10px;
+            border: 2px solid #e0e0e0;
+            margin-bottom: 20px;
+            width: 70%;
+            box-sizing: border-box;
+            transition: border-color 0.3s ease, box-shadow 0.3s ease;
+            background: white;
+   
+}
+button {
+    margin-top: 10px;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    background-color: #4CAF50;
+    color: white;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #45a049;
+}
+#result{
+    display: none;
+    margin: 20px 0 0 0;
+    font-size: 1.3rem;
+    font-weight: 600;
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, rgba(215, 221, 249, 0.1), rgba(229, 209, 248, 0.1));
+    border: 1px solid rgba(102, 126, 234, 0.2);
+    animation: fadeIn 0.5s ease-in;
+    width: 100%;
+    box-sizing: border-box;
+}
+#coder-title{
+    font-size: 20px;
+ 
+
+
+}

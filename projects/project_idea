@@ -1,0 +1,88 @@
+<!-- 🟢 Basic Projects
+1. ✅ Calculator
+Concepts: Variables, functions, eval(), DOM
+
+Features: Basic +, –, ×, ÷ calculator with buttons
+
+✅ Want the code? Just ask: "Calculator project code"
+
+2. ✅ Digital Clock
+https://claude.ai/public/artifacts/e29bbd2a-0e28-4a10-bc04-bbf40f619afb
+Concepts: Date object, DOM, setInterval
+
+Features: Real-time digital clock (HH:MM:SS format)
+
+✅ Ask: "Digital clock project code"
+
+3. ✅ Tip Calculator
+Concepts: Math, form input, event handling
+
+Features: Enter bill & tip %, get result
+
+✅ Ask: "Tip calculator code"
+
+🟡 Intermediate Projects
+4. ✅ To-Do List App
+Concepts: Arrays, DOM, event listeners, localStorage
+
+Features: Add, delete, mark done, save in browser
+
+✅ Ask: "To-do list project code"
+
+5. ✅ Quiz App
+Concepts: Arrays of objects, DOM, logic
+
+Features: Display question, track score
+
+✅ Ask: "Quiz app code"
+
+6. ✅ Weather App (API-based)
+Concepts: fetch(), async/await, APIs
+
+Features: Get weather info using OpenWeather API
+
+✅ Ask: "Weather app code"
+
+7. ✅ Form Validation
+Concepts: RegEx, error handling
+
+Features: Check email, password strength
+
+✅ Ask: "Form validation code"
+
+🔴 Advanced Projects
+8. ✅ Expense Tracker
+Concepts: LocalStorage, charting, modular JS
+
+Features: Add/delete income & expenses, chart, balance
+
+✅ Ask: "Expense tracker code"
+
+9. ✅ Memory Game
+Concepts: Event handling, array shuffle, timer
+
+Features: Flip cards to find matching pairs
+
+✅ Ask: "Memory game code"
+
+10. ✅ Typing Speed Test
+Concepts: Timers, input tracking, string comparison
+
+Features: Measure typing speed & accuracy
+
+✅ Ask: "Typing test code"
+
+11. ✅ JavaScript Notes App
+Concepts: CRUD, localStorage, DOM manipulation
+
+Features: Add/edit/delete notes
+
+✅ Ask: "Notes app code"
+
+12. ✅ Chat UI (Frontend only)
+Concepts: DOM, event handling, UX design
+
+Features: Fake chatbot-style conversation
+
+✅ Ask: "Chat UI code"
+ -->

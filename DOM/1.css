@@ -1,0 +1,26 @@
+/* body{
+    background-color: antiquewhite;
+}
+h1{
+    color: blue;
+}
+h4{
+    color: gray;
+}
+p{
+    background-color: gainsboro;
+}
+button{
+    color: black;
+    background-color: yellowgreen;
+    border-radius: 40%;
+} */
+ #box{
+    height: 250px;
+    width: 100px;
+    border: 1px solid black;
+    margin: 5px;
+    text-align: center;
+    background-color: aqua;
+    
+ } 
